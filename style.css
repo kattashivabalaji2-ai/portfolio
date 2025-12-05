@@ -1,0 +1,128 @@
+/* --- GLOBAL STYLES --- */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background: linear-gradient(135deg, #0d0c1d, #1d2671, #5c3d99);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+/* Animated Gradient */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ffdd57;
+    transform: scale(1.1);
+}
+
+/* HOME PAGE */
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    gap: 50px;
+}
+
+.home-container img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 5px solid rgba(255,255,255,0.4);
+    box-shadow: 0px 0px 25px #000;
+    animation: fadeIn 1.5s ease;
+}
+
+.home-text {
+    max-width: 500px;
+    animation: slideUp 1.5s ease;
+}
+
+.home-text h1 {
+    font-size: 45px;
+}
+
+.home-text p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* RESUME PAGE */
+.resume-section {
+    padding: 40px 80px;
+}
+
+.resume-card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(15px);
+    animation: fadeIn 1.2s;
+}
+
+/* BIODATA TABLE */
+.biodata-table {
+    width: 60%;
+    margin: 50px auto;
+    border-collapse: collapse;
+}
+
+.biodata-table th, .biodata-table td {
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 12px 20px;
+}
+
+.biodata-table tr:hover {
+    background: rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff9966, #ff5e62);
+    border-radius: 30px;
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
